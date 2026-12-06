@@ -1,0 +1,21 @@
+/* Global styles and theme variables. Dark theme follows the OS setting. */
+:root {
+  --bg: #ffffff;
+  --fg: #1f2328;
+  --accent: #d1495b;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181d;
+    --fg: #e6e6e6;
+    --accent: #ef6f7f;
+  }
+}
+
+body {
+  margin: 0;
+}
