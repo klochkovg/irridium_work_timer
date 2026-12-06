@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Build output (Vite → dist/, Cloudflare Pages builds it from source)
+dist/
+dist-ssr/
+*.local
+
+# Vite / Vitest caches and reports
+.vite/
+coverage/
+*.tsbuildinfo
+
+# PWA dev service worker output (vite-plugin-pwa devOptions)
+dev-dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment files (keep secrets out of git)
+.env
+.env.*
+!.env.example
+
+# Android (Capacitor). The android/ project itself IS committed;
+# only build output, local machine config and copied web assets are ignored.
+# (Capacitor also generates its own android/.gitignore with similar rules.)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Claude Code: personal settings only (shared .claude/ config stays tracked)
+.claude/settings.local.json
+
+# Editors / IDEs
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
