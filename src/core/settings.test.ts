@@ -8,6 +8,7 @@ describe('DEFAULT_SETTINGS', () => {
       shortBreakMinutes: 5,
       longBreakMinutes: 15,
       sessionsBeforeLongBreak: 4,
+      autoStartNext: false,
     })
   })
 })

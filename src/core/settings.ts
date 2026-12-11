@@ -6,6 +6,8 @@ export interface Settings {
   longBreakMinutes: number
   /** Number of work sessions before a long break. */
   sessionsBeforeLongBreak: number
+  /** Start the next phase automatically when one finishes. */
+  autoStartNext: boolean
 }
 
 export const DEFAULT_SETTINGS: Readonly<Settings> = {
@@ -13,4 +15,5 @@ export const DEFAULT_SETTINGS: Readonly<Settings> = {
   shortBreakMinutes: 5,
   longBreakMinutes: 15,
   sessionsBeforeLongBreak: 4,
+  autoStartNext: false,
 }
