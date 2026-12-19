@@ -2,7 +2,10 @@
 :root {
   --bg: #ffffff;
   --fg: #1f2328;
+  --muted: #6b7280;
+  --border: #d0d7de;
   --accent: #d1495b;
+  --break: #2a9d8f;
   font-family: system-ui, sans-serif;
   background: var(--bg);
   color: var(--fg);
@@ -12,10 +15,32 @@
   :root {
     --bg: #16181d;
     --fg: #e6e6e6;
+    --muted: #9aa1ab;
+    --border: #3a3f48;
     --accent: #ef6f7f;
+    --break: #4fc3b4;
   }
 }
 
 body {
   margin: 0;
+}
+
+button {
+  font: inherit;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+button:hover {
+  border-color: var(--accent);
+}
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
 }
